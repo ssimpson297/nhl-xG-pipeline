@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+
+# Data and databases (large / re-creatable)
+data/*
+!data/.gitkeep
+*.db
+*.sqlite
+
+# OS / editor
+.DS_Store
+.vscode/
